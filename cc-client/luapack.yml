@@ -1,0 +1,2 @@
+entry: src/index.lua
+output: dist/remote-workspace.lua
